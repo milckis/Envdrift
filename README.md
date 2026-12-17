@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/milckis/envdrift/actions/workflows/ci.yml/badge.svg)](https://github.com/milckis/envdrift/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 
 Stop shipping broken deploys because someone added `process.env.STRIPE_KEY` and forgot `.env.example`.
