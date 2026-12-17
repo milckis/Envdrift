@@ -7,7 +7,7 @@ name = "envdrift"
 version = "0.1.0"
 description = "Detect drift between environment variables used in code, .env.example and .env."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = ["dotenv", "env", "ci", "devtools", "linter"]
 dependencies = []
